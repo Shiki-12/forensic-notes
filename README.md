@@ -1,22 +1,22 @@
-# Digital Forensics Lab Notes (Pemetaan LKS)
+# Digital Forensics Lab Notes
 
-Catatan praktik pribadi 6 dari 8 topik prioritas Digital Forensics yang gua kerjain langsung di WSL Kali Linux (`shiki`), lengkap dengan sampel latihan, bukti tangkapan layar terminal asli, gambar hasil carving, dan cheatsheet singkat buat persiapan LKS.
+Catatan praktik pribadi 6 dari 8 topik prioritas Digital Forensics yang kurleb saya kerjain langsung di WSL Kali Linux dengan user (`shiki`) bukti tangkapan layar terminal asli, gambar hasil carving dll lah.
 
 ## Daftar Topik & Progres (6/8 — 75%)
 
 | # | Topik | Fokus Tools & Teknik | Status | Dokumentasi |
-|---|---|---|---|---|
-| 01 | Metadata Analysis | `exiftool`, `strings -el`, `unzip -p`, `file` (gambar & `.docx`) | Selesai | [01_metadata_exiftool_strings.md](docs/01_metadata_exiftool_strings.md) |
-| 02 | Steganography | `steghide`, `zsteg`, `pngcheck`, Unicode homoglyph, WAV LSB, EOF XOR | Selesai | [02_steganography.md](docs/02_steganography.md) |
-| 03 | File Carving | `binwalk`, `foremost`, `xxd`, perbaikan magic bytes PNG | Selesai | [03_file_carving.md](docs/03_file_carving.md) |
-| 04 | Network Packet Analysis | `tshark`, `capinfos`, `--export-objects http`, DNS exfil, FTP | Selesai | [04_network_forensic_pcap.md](docs/04_network_forensic_pcap.md) |
-| 05 | OS Forensic Artifacts | `sqlite3` (Chromium History/WebKit epoch), `auth.log`, `.bash_history` | Selesai | [05_os_forensic_artifacts.md](docs/05_os_forensic_artifacts.md) |
-| 06 | Windows Registry Analysis | `hivexsh`, `hivexget`, `regripper`, `Run`/`RunOnce`, `UserAssist` ROT13 | Selesai | [06_registry_analysis.md](docs/06_registry_analysis.md) |
+| --- | --- | --- | --- | --- |
+| 01 | Metadata Analysis | `exiftool`, `strings -el`, `unzip -p`, `file` (gambar & `.docx`) | Selesai | 01_metadata_exiftool_strings |
+| 02 | Steganography | `steghide`, `zsteg`, `pngcheck`, Unicode homoglyph, WAV LSB, EOF XOR | Selesai | 02_steganography |
+| 03 | File Carving | `binwalk`, `foremost`, `xxd`, perbaikan magic bytes PNG | Selesai | 03_file_carving |
+| 04 | Network Packet Analysis | `tshark`, `capinfos`, `--export-objects http`, DNS exfil, FTP | Selesai | 04_network_forensic_pcap |
+| 05 | OS Forensic Artifacts | `sqlite3` (Chromium History/WebKit epoch), `auth.log`, `.bash_history` | Selesai | 05_os_forensic_artifacts |
+| 06 | Windows Registry Analysis | `hivexsh`, `hivexget`, `regripper`, `Run`/`RunOnce`, `UserAssist` ROT13 | Selesai | 06_registry_analysis |
 
 ## Ringkasan Temuan & Flag Terverifikasi
 
 | Topik | Kasus / Sampel | Sumber | Hasil / Flag |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Metadata | `cat.jpg` | `vivian-dai/PicoCTF2021-Writeup` | `picoCTF{the_m3tadata_1s_modified}` |
 | Metadata | `exif_sample.jpg` | `ShundaZhang/CTF` | `flag{3l1t3_3x1f_4uth0r1ty_dud3br0}` |
 | Metadata | `laporan_insiden.docx` | Simulasi lab mandiri | `LKS{d0cx_m3t4d4t4_b0ngk4r}`, `LKS{utf16_str1ngs_d1_d0cx}` |
@@ -40,7 +40,7 @@ Catatan praktik pribadi 6 dari 8 topik prioritas Digital Forensics yang gua kerj
 
 ## Struktur Catatan
 
-```text
+```
 .
 ├── README.md
 ├── docs/
@@ -53,4 +53,4 @@ Catatan praktik pribadi 6 dari 8 topik prioritas Digital Forensics yang gua kerj
 └── screenshots/
 ```
 
-Semua latihan ini gua kerjain langsung di WSL Kali Linux Rolling, tanpa tools brute-force password kayak `stegseek` atau `stegcracker`.
+Semua latihan ini di kerjain langsung di WSL Kali Linux, tanpa tools brute-force dll.
